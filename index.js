@@ -29,7 +29,7 @@ const products = [
         name: 'Hamburguesa Clásica',
         description: 'Deliciosa hamburguesa con carne, queso, lechuga y tomate',
         price: 8.99,
-        image: '../src/Hamburgesa.jpg',
+        image: 'Hamburgesa.jpg',
         rating: 4.5,
     },
     {
@@ -37,7 +37,7 @@ const products = [
         name: 'Pizza Pepperoni',
         description: 'Pizza tradicional con queso derretido y pepperoni crujiente',
         price: 12.99,
-        image: '../src/Pizza.jpg',
+        image: 'Pizza.jpg',
         rating: 4.8,
     },
     {
@@ -45,7 +45,7 @@ const products = [
         name: 'Papas Fritas Crujientes',
         description: 'Papas fritas doradas y crujientes con sal al gusto',
         price: 4.99,
-        image: '../src/Papas.jpg',
+        image: 'Papas.jpg',
         rating: 4.3,
     },
     {
@@ -53,7 +53,7 @@ const products = [
         name: 'Tacos Mexicanos',
         description: 'Tres tacos de pollo asado con salsa fresca y cilantro',
         price: 9.99,
-        image: '../src/Tacos.jpg',
+        image: 'Tacos.jpg',
         rating: 4.7,
     },
     {
@@ -61,7 +61,7 @@ const products = [
         name: 'Hot Dog Especial',
         description: 'Hot dog con queso, bacon y mostaza gourmet',
         price: 7.99,
-        image: '../src/Hotdog.jpg',
+        image: 'Hotdog.jpg',
         rating: 4.4,
     },
     {
@@ -69,7 +69,7 @@ const products = [
         name: 'Bebida Refrescante',
         description: 'Refresco frío con hielo y limón para acompañar tu comida',
         price: 2.99,
-        image: '../src/Bebida.jpg',
+        image: 'Bebida.jpg',
         rating: 4.2,
     },
 ];
